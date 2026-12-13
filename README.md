@@ -85,6 +85,10 @@ Full instructions, including the alternative update-PKG route for PS4, are in [`
 
 Open an issue with a screenshot, where it happened (stage, menu, scene), and what you expected. Lines that are still Japanese, cut off or overlapping are all useful.
 
+## Support
+
+If you'd like to support my work, you can [buy me a coffee on Ko-fi](https://ko-fi.com/waifoof). It's completely optional: everything here stays free.
+
 ## Legal
 
 This is an unofficial, non-commercial fan project with no affiliation with Bandai Namco Entertainment, Granzella, or the owners of the featured series. Game names, text and artwork belong to their respective owners. No game data is distributed. Please own the game and support the official release.
